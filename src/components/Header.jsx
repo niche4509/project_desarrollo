@@ -10,13 +10,17 @@ const Header = ()=>{
 
     return(
         <>
-        <header>
-            <img src="images/logo.png" alt="Logo del supermercado"/>
-            <h1>Bienvenido al Supermercado</h1>
+        <header class="bg-green-600 text-white p-4 flex justify-between items-center">
+            <div class="logo">
+            <h1 class="text-xl font-bold">🛒 El Buen Sabor</h1>
+            </div>
             <nav>
-            <a href="#">Inicio</a>
-            <a href="/temp/producto.html">Productos</a>
-            <a href="/temp/contacto.html">Contacto</a>
+            <ul class="flex gap-4 list-none">
+                <li><a href="#" class="font-bold hover:underline">Inicio</a></li>
+                <li><a href="#" class="font-bold hover:underline">Productos</a></li>
+                <li><a href="#" class="font-bold hover:underline">Ofertas</a></li>
+                <li><a href="#" class="font-bold hover:underline">Contacto</a></li>
+            </ul>
             </nav>
         </header>
 
